@@ -1,0 +1,41 @@
+order_id,order_date,customer_name,product,category,region,quantity,unit_price,revenue,payment_method,customer_segment
+ORD-1001,2025-01-03,Nova Market,Wireless Mouse,Electronics,Khartoum,4,18,72,Cash,Small Business
+ORD-1002,2025-01-05,Blue Nile Cafe,Espresso Beans,Food,Khartoum,12,9,108,Card,Hospitality
+ORD-1003,2025-01-09,Sahara Retail,Desk Lamp,Home Office,Omdurman,5,24,120,Bank Transfer,Retail
+ORD-1004,2025-01-14,Nile Tech,USB-C Hub,Electronics,Bahri,3,35,105,Card,Small Business
+ORD-1005,2025-01-22,Green Pharmacy,Storage Box,Operations,Omdurman,8,11,88,Cash,Healthcare
+ORD-1006,2025-02-02,Nova Market,Keyboard,Electronics,Khartoum,6,27,162,Card,Small Business
+ORD-1007,2025-02-08,Blue Nile Cafe,Paper Cups,Food,Khartoum,20,3,60,Cash,Hospitality
+ORD-1008,2025-02-12,Atlas Boutique,Receipt Printer,Operations,Bahri,2,120,240,Bank Transfer,Retail
+ORD-1009,2025-02-19,Sahara Retail,Office Chair,Home Office,Omdurman,2,95,190,Card,Retail
+ORD-1010,2025-02-26,Nile Tech,Monitor Stand,Home Office,Bahri,7,22,154,Card,Small Business
+ORD-1011,2025-03-03,Green Pharmacy,Barcode Scanner,Operations,Omdurman,1,145,145,Bank Transfer,Healthcare
+ORD-1012,2025-03-06,Nova Market,Wireless Mouse,Electronics,Khartoum,10,18,180,Card,Small Business
+ORD-1013,2025-03-12,Atlas Boutique,Label Rolls,Operations,Bahri,15,5,75,Cash,Retail
+ORD-1014,2025-03-16,Blue Nile Cafe,Espresso Beans,Food,Khartoum,18,9,162,Card,Hospitality
+ORD-1015,2025-03-24,Sahara Retail,Desk Lamp,Home Office,Omdurman,8,24,192,Cash,Retail
+ORD-1016,2025-04-01,Nile Tech,USB-C Hub,Electronics,Bahri,6,35,210,Bank Transfer,Small Business
+ORD-1017,2025-04-07,Green Pharmacy,Storage Box,Operations,Omdurman,11,11,121,Cash,Healthcare
+ORD-1018,2025-04-11,Nova Market,Keyboard,Electronics,Khartoum,8,27,216,Card,Small Business
+ORD-1019,2025-04-17,Atlas Boutique,Receipt Printer,Operations,Bahri,1,120,120,Bank Transfer,Retail
+ORD-1020,2025-04-28,Blue Nile Cafe,Paper Cups,Food,Khartoum,35,3,105,Cash,Hospitality
+ORD-1021,2025-05-02,Sahara Retail,Office Chair,Home Office,Omdurman,4,95,380,Card,Retail
+ORD-1022,2025-05-06,Nile Tech,Monitor Stand,Home Office,Bahri,9,22,198,Card,Small Business
+ORD-1023,2025-05-13,Green Pharmacy,Barcode Scanner,Operations,Omdurman,2,145,290,Bank Transfer,Healthcare
+ORD-1024,2025-05-20,Nova Market,Wireless Mouse,Electronics,Khartoum,14,18,252,Card,Small Business
+ORD-1025,2025-05-27,Atlas Boutique,Label Rolls,Operations,Bahri,20,5,100,Cash,Retail
+ORD-1026,2025-06-02,Blue Nile Cafe,Espresso Beans,Food,Khartoum,22,9,198,Card,Hospitality
+ORD-1027,2025-06-08,Sahara Retail,Desk Lamp,Home Office,Omdurman,9,24,216,Cash,Retail
+ORD-1028,2025-06-14,Nile Tech,USB-C Hub,Electronics,Bahri,8,35,280,Bank Transfer,Small Business
+ORD-1029,2025-06-19,Green Pharmacy,Storage Box,Operations,Omdurman,16,11,176,Cash,Healthcare
+ORD-1030,2025-06-25,Nova Market,Keyboard,Electronics,Khartoum,9,27,243,Card,Small Business
+ORD-1031,2025-07-01,Atlas Boutique,Receipt Printer,Operations,Bahri,3,120,360,Bank Transfer,Retail
+ORD-1032,2025-07-06,Blue Nile Cafe,Paper Cups,Food,Khartoum,40,3,120,Cash,Hospitality
+ORD-1033,2025-07-13,Sahara Retail,Office Chair,Home Office,Omdurman,5,95,475,Card,Retail
+ORD-1034,2025-07-21,Nile Tech,Monitor Stand,Home Office,Bahri,12,22,264,Card,Small Business
+ORD-1035,2025-07-28,Green Pharmacy,Barcode Scanner,Operations,Omdurman,2,145,290,Bank Transfer,Healthcare
+ORD-1036,2025-08-04,Nova Market,Wireless Mouse,Electronics,Khartoum,16,18,288,Card,Small Business
+ORD-1037,2025-08-10,Atlas Boutique,Label Rolls,Operations,Bahri,24,5,120,Cash,Retail
+ORD-1038,2025-08-15,Blue Nile Cafe,Espresso Beans,Food,Khartoum,26,9,234,Card,Hospitality
+ORD-1039,2025-08-23,Sahara Retail,Desk Lamp,Home Office,Omdurman,11,24,264,Cash,Retail
+ORD-1040,2025-08-31,Nile Tech,USB-C Hub,Electronics,Bahri,10,35,350,Bank Transfer,Small Business
