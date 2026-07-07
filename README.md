@@ -1,6 +1,6 @@
 # Smart Data Analyst Agent for Small Businesses
 
-An AI-style business analytics agent that turns small business CSV or Excel data into KPIs, charts, insights, and actionable recommendations.
+A business analytics automation app that turns small business CSV or Excel data into KPIs, charts, insights, and actionable recommendations.
 
 ## Problem
 
@@ -23,7 +23,7 @@ This project includes a visible agent workflow, not only charts:
 - Execution trace: each step is shown in the UI for client trust
 - Report generation: the final output is packaged for a business owner
 
-The current version uses deterministic analytics tools so it works without paid API keys. An OpenAI or other LLM reasoning layer can be added later for natural-language Q&A over the uploaded dataset.
+The current version uses deterministic analytics tools, so it works without paid API keys and remains easy for clients to inspect as a reliable analytics workflow.
 
 ## Features
 
